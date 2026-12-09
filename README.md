@@ -1,7 +1,7 @@
 <samp>
 % Hey there, my name is Ethan.
 
-% I am a programmer located in South Florida. 
+% I am a programmer located on the East Coast. 
 
 - My homepage is [here](https://ethmcc.github.io).
 - You can find my blog posts [here](https://ethmcc.github.io/archives). 
